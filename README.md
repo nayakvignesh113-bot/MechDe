@@ -65,3 +65,5 @@ Static site, no build step. Open `index.html`, or serve with GitHub Pages (Setti
 ## Caveats
 
 Methods follow standard textbook practice (Shigley, Bhandari/PSG conventions, AGMA, IS 800/875 concepts). Temperature, corrosion and V-belt tension data are indicative. Verify final designs against codes, certified material data and manufacturer catalogues.
+
+**Calculation report**: every calculator page has a *Calculation report* button. It writes the inputs, material values at the set temperature, formulas, results, checks and figures to a Word file, or prints them to PDF.
